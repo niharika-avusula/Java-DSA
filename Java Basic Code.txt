@@ -1,0 +1,7 @@
+Java Basic Code
+class main{
+  public static void main(String args[])
+    {
+       print("Hello World");
+    }
+}
